@@ -93,3 +93,7 @@ temp/
 *recording*.webm
 *recording*.mp4
 *trace*.jsonl
+
+# 网关运行时权利状态（发布包/撤回表），不入库
+server/data/
+server/data-verify/

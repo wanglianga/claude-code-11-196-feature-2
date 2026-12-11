@@ -9,6 +9,7 @@ import {
 } from './data/labels';
 import { byteLength, filterMarkup } from './core/sanitizer';
 import { renderStaffView } from './core/staffView';
+import FigureDesk from './figures/FigureDesk';
 import {
   clearState,
   loadState,
@@ -327,8 +328,11 @@ export default function App() {
             {state.restrictionsActive ? '关闭收紧规则' : '启用收紧规则'}
           </button>
           <button id="reset" type="button" onClick={resetAll}>重置</button>
+          <a className="viewer-link" href="./viewer/" target="_blank" rel="noreferrer">打开访客公开窗口</a>
         </div>
       </header>
+
+      <FigureDesk labelId={labelId} revisionId={revisionId} />
 
       <section className="panels">
         <article className="panel">

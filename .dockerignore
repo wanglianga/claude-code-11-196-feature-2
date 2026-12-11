@@ -3,6 +3,10 @@ dist
 test-results
 fixture
 .git
-Dockerfile
-docker-compose.yml
-.dockerignore
+.gitignore
+*.log
+server/data
+server/data-verify
+.claude
+.codex
+README.md

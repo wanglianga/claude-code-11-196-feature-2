@@ -8,7 +8,11 @@
     "build": "tsc --noEmit && vite build --base ./ --target esnext",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "verify:figures": "node scripts/verify-figures.mjs",
+    "assets": "node scripts/generate-assets.mjs",
+    "start": "node server/gateway.mjs",
+    "gateway": "node server/gateway.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.4.1",

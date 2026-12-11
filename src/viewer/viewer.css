@@ -1,0 +1,121 @@
+:root {
+  --ink: #263126;
+  --paper: #f2f3ec;
+  --card: #ffffff;
+  --line: #bfcabc;
+  --accent: #2f6b4f;
+  --warn: #9a5b2f;
+  --muted: #5d6b5d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 15px/1.55 system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.viewer {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 18px 20px 28px;
+}
+
+.viewer header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.viewer-meta {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.viewer nav select {
+  font: inherit;
+  padding: 4px 8px;
+}
+
+.viewer-stage {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+  margin: 14px 0;
+}
+
+.viewer-stage[data-revoked='true'] {
+  border-color: var(--warn);
+  background: #faf4ec;
+}
+
+.figure-view {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.figure-view canvas {
+  display: block;
+  width: 320px;
+  height: 166px;
+  border: 1px solid var(--line);
+  background: #eceee6;
+  /* 位图保持像素真实，不做平滑重采样，便于逐像素核对 */
+  image-rendering: pixelated;
+}
+
+.figure-view.is-blocked canvas {
+  border-style: dashed;
+}
+
+.figure-view figcaption p {
+  margin: 2px 0;
+}
+
+.figure-alt {
+  font-weight: 600;
+}
+
+.figure-caption {
+  color: var(--muted);
+}
+
+.blocked-note {
+  margin: 10px 0 0;
+  color: var(--warn);
+  font-weight: 600;
+}
+
+.viewer-receipt {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.viewer-receipt h2 {
+  font-size: 15px;
+  margin: 4px 0 8px;
+}
+
+.viewer-receipt ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.viewer-loading,
+.viewer-empty,
+.viewer-error {
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}

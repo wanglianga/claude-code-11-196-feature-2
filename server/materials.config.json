@@ -1,0 +1,92 @@
+{
+  "thumbSize": { "width": 320, "height": 166 },
+  "masterSize": { "width": 640, "height": 332 },
+  "placeholder": {
+    "base": [226, 228, 222],
+    "frame": [150, 158, 150],
+    "mark": [178, 184, 178]
+  },
+  "materials": [
+    {
+      "id": "MAT-001",
+      "title": "梨木活字纸纹",
+      "rights": "public",
+      "thumb": {
+        "base": [72, 118, 96],
+        "noiseChannel": 1,
+        "noiseAmplitude": 6,
+        "seed": 101,
+        "marker": { "x": 24, "y": 20, "w": 64, "h": 48, "color": [40, 88, 72] }
+      },
+      "master": {
+        "fileName": "image-0.png",
+        "base": [28, 54, 42],
+        "noiseAmplitude": 42,
+        "seed": 9001,
+        "marker": { "x": 64, "y": 48, "w": 128, "h": 96, "color": [150, 190, 160] }
+      }
+    },
+    {
+      "id": "MAT-002",
+      "title": "线装装帧布脊",
+      "rights": "public",
+      "thumb": {
+        "base": [122, 104, 78],
+        "noiseChannel": 0,
+        "noiseAmplitude": 6,
+        "seed": 202,
+        "marker": { "x": 200, "y": 26, "w": 64, "h": 48, "color": [96, 80, 58] }
+      },
+      "master": {
+        "fileName": "image-1.png",
+        "base": [64, 52, 38],
+        "noiseAmplitude": 42,
+        "seed": 9002,
+        "marker": { "x": 400, "y": 60, "w": 128, "h": 96, "color": [196, 170, 128] }
+      }
+    },
+    {
+      "id": "MAT-003",
+      "title": "馆藏印章印蜕",
+      "rights": "public",
+      "thumb": {
+        "base": [138, 72, 72],
+        "noiseChannel": 2,
+        "noiseAmplitude": 6,
+        "seed": 303,
+        "marker": { "x": 128, "y": 96, "w": 64, "h": 48, "color": [170, 60, 60] }
+      },
+      "master": {
+        "fileName": "image-2.png",
+        "base": [72, 30, 30],
+        "noiseAmplitude": 42,
+        "seed": 9003,
+        "marker": { "x": 256, "y": 190, "w": 128, "h": 96, "color": [210, 110, 110] }
+      }
+    },
+    {
+      "id": "MAT-004",
+      "title": "馆内展柜整页图录",
+      "rights": "staff-only",
+      "master": {
+        "fileName": "image-3.png",
+        "base": [42, 48, 60],
+        "noiseAmplitude": 48,
+        "seed": 9004,
+        "marker": { "x": 96, "y": 120, "w": 160, "h": 120, "color": [120, 140, 176] }
+      }
+    },
+    {
+      "id": "MAT-005",
+      "title": "来源待核捐赠照片",
+      "rights": "undetermined",
+      "master": {
+        "fileName": "image-4.png",
+        "base": [58, 48, 40],
+        "noiseAmplitude": 48,
+        "seed": 9005,
+        "marker": { "x": 360, "y": 140, "w": 160, "h": 120, "color": [176, 150, 120] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "thumbSize": {
+    "width": 320,
+    "height": 166
+  },
+  "masterSize": {
+    "width": 640,
+    "height": 332
+  },
+  "materials": {
+    "MAT-001": {
+      "id": "MAT-001",
+      "title": "梨木活字纸纹",
+      "rights": "public",
+      "thumb": {
+        "fileName": "MAT-001.thumb.png",
+        "bytes": 35598,
+        "sha256": "4bef80235f14427b22aeefc4ecfbea5e4801916e55717ff18eb9d29b7372c6cb",
+        "width": 320,
+        "height": 166,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 56,
+            "y": 44,
+            "r": 40,
+            "g": 88,
+            "b": 72
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 72,
+            "g": 124,
+            "b": 96
+          },
+          {
+            "name": "corner-br",
+            "x": 315,
+            "y": 161,
+            "r": 72,
+            "g": 124,
+            "b": 96
+          }
+        ]
+      },
+      "master": {
+        "fileName": "image-0.png",
+        "bytes": 291253,
+        "sha256": "bf83fc791ae49fecc2b75675e970ea039775f5b0aadcfe49f0ea29a501264280",
+        "width": 640,
+        "height": 332,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 128,
+            "y": 96,
+            "r": 190,
+            "g": 230,
+            "b": 200
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 57,
+            "g": 83,
+            "b": 71
+          },
+          {
+            "name": "corner-br",
+            "x": 635,
+            "y": 327,
+            "r": 64,
+            "g": 90,
+            "b": 78
+          }
+        ]
+      }
+    },
+    "MAT-002": {
+      "id": "MAT-002",
+      "title": "线装装帧布脊",
+      "rights": "public",
+      "thumb": {
+        "fileName": "MAT-002.thumb.png",
+        "bytes": 35591,
+        "sha256": "b80696acbacd0b4f15cc170981c97bc98f3d1e160c2ffe508613cd88308e1744",
+        "width": 320,
+        "height": 166,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 232,
+            "y": 50,
+            "r": 102,
+            "g": 80,
+            "b": 58
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 128,
+            "g": 104,
+            "b": 78
+          },
+          {
+            "name": "corner-br",
+            "x": 315,
+            "y": 161,
+            "r": 120,
+            "g": 104,
+            "b": 78
+          }
+        ]
+      },
+      "master": {
+        "fileName": "image-1.png",
+        "bytes": 290344,
+        "sha256": "ff9ad642f3157c7c3d726bf6ec979933e0645c3626691c9306a5bef0e254fe73",
+        "width": 640,
+        "height": 332,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 464,
+            "y": 108,
+            "r": 177,
+            "g": 151,
+            "b": 109
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 51,
+            "g": 39,
+            "b": 25
+          },
+          {
+            "name": "corner-br",
+            "x": 635,
+            "y": 327,
+            "r": 43,
+            "g": 31,
+            "b": 17
+          }
+        ]
+      }
+    },
+    "MAT-003": {
+      "id": "MAT-003",
+      "title": "馆藏印章印蜕",
+      "rights": "public",
+      "thumb": {
+        "fileName": "MAT-003.thumb.png",
+        "bytes": 35568,
+        "sha256": "273584415452fb1a10f570333d4e249c375b282010b9f22bd33e4383e0959abc",
+        "width": 320,
+        "height": 166,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 160,
+            "y": 120,
+            "r": 170,
+            "g": 60,
+            "b": 62
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 138,
+            "g": 72,
+            "b": 76
+          },
+          {
+            "name": "corner-br",
+            "x": 315,
+            "y": 161,
+            "r": 138,
+            "g": 72,
+            "b": 67
+          }
+        ]
+      },
+      "master": {
+        "fileName": "image-2.png",
+        "bytes": 287053,
+        "sha256": "8e79977b78f525925c96c29df26521447fd0a3fb571fd16c9b624f4d2eeafe6a",
+        "width": 640,
+        "height": 332,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 320,
+            "y": 238,
+            "r": 249,
+            "g": 149,
+            "b": 149
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 57,
+            "g": 15,
+            "b": 15
+          },
+          {
+            "name": "corner-br",
+            "x": 635,
+            "y": 327,
+            "r": 69,
+            "g": 27,
+            "b": 27
+          }
+        ]
+      }
+    },
+    "MAT-004": {
+      "id": "MAT-004",
+      "title": "馆内展柜整页图录",
+      "rights": "staff-only",
+      "thumb": null,
+      "master": {
+        "fileName": "image-3.png",
+        "bytes": 326413,
+        "sha256": "70f8ceab5a884927c84d275daf843166c1cda0ecd54d9ac669c495d00a6787f5",
+        "width": 640,
+        "height": 332,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 176,
+            "y": 180,
+            "r": 142,
+            "g": 162,
+            "b": 198
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 19,
+            "g": 25,
+            "b": 37
+          },
+          {
+            "name": "corner-br",
+            "x": 635,
+            "y": 327,
+            "r": 1,
+            "g": 7,
+            "b": 19
+          }
+        ]
+      }
+    },
+    "MAT-005": {
+      "id": "MAT-005",
+      "title": "来源待核捐赠照片",
+      "rights": "undetermined",
+      "thumb": null,
+      "master": {
+        "fileName": "image-4.png",
+        "bytes": 324724,
+        "sha256": "46ec087a207161ab90976d5116c62f71c25fb93c69f174530eb6360311b9a39d",
+        "width": 640,
+        "height": 332,
+        "samples": [
+          {
+            "name": "marker-center",
+            "x": 440,
+            "y": 200,
+            "r": 163,
+            "g": 137,
+            "b": 107
+          },
+          {
+            "name": "corner-tl",
+            "x": 4,
+            "y": 4,
+            "r": 87,
+            "g": 77,
+            "b": 69
+          },
+          {
+            "name": "corner-br",
+            "x": 635,
+            "y": 327,
+            "r": 42,
+            "g": 32,
+            "b": 24
+          }
+        ]
+      }
+    }
+  },
+  "placeholder": {
+    "fileName": "placeholder.png",
+    "bytes": 639,
+    "sha256": "5276c53dff0cd1188b214488337dd15b98bfda70b276e7ea0f97e8d727913cec",
+    "width": 320,
+    "height": 166,
+    "samples": [
+      {
+        "name": "marker-center",
+        "x": 160,
+        "y": 83,
+        "r": 178,
+        "g": 184,
+        "b": 178
+      },
+      {
+        "name": "frame-tl",
+        "x": 2,
+        "y": 2,
+        "r": 150,
+        "g": 158,
+        "b": 150
+      },
+      {
+        "name": "base",
+        "x": 16,
+        "y": 16,
+        "r": 226,
+        "g": 228,
+        "b": 222
+      }
+    ]
+  },
+  "approvedSet": {
+    "fileName": "approved-set.png",
+    "bytes": 106983,
+    "sha256": "6271ae4dea65d8459520492d8785b73218183bb027d946529dd09f4b3ae3c0ba",
+    "width": 960,
+    "height": 166
+  }
+}
